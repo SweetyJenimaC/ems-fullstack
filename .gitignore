@@ -1,0 +1,14 @@
+# Spring Boot
+backend/target/
+backend/.classpath
+backend/.project
+backend/.settings/
+
+# React
+frontend/node_modules/
+frontend/build/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
